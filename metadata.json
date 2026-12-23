@@ -1,0 +1,6 @@
+{
+  "name": "TalentFlow",
+  "description": "Standalone modular ATS workflow platform with a Command Center, node-to-node intake overview, drag-and-drop logic builder, direct Google Sheets and Gmail integration, and a RAG-grounded Gemini technical manual.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
